@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CODEx — Fashion Apparel & Accessories</title>
+  <meta name="description" content="CODEx — Modern T-shirts, trousers and fashion accessories. Fast, accessible, and responsive e-commerce demo." />
+  <meta property="og:title" content="CODEx - Fashion Apparel & Accessories" />
+  <meta property="og:description" content="Modern T-shirts, trousers and fashion accessories" />
+  <meta name="theme-color" content="#1f2937" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="CODEx Home">CODEx</a>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Search T-shirts, trousers, accessories..." aria-label="Search products" />
+      </div>
+      <div class="header-actions">
+        <button id="themeToggle" aria-pressed="false" aria-label="Toggle dark or light mode">🌙</button>
+        <button id="wishlistBtn" aria-label="Wishlist">♡ <span id="wishCount">0</span></button>
+        <a class="cart-link" href="cart.html" aria-label="Cart">🛒 <span id="cartCount">0</span></a>
+        <button id="loginBtn" aria-haspopup="dialog" aria-controls="authModal">Login</button>
+      </div>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+
+    <nav id="mainNav" class="main-nav" role="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="#" data-cat="all">All</a></li>
+        <li><a href="#" data-cat="tshirts">T-shirts</a></li>
+        <li><a href="#" data-cat="trousers">Trousers</a></li>
+        <li><a href="#" data-cat="accessories">Accessories</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1>CODEx — Wear Confidence</h1>
+          <p>Premium tees, comfortable trousers & curated accessories — made for everyday style.</p>
+          <a class="btn-primary" href="#products" id="shopNow">Shop Latest</a>
+        </div>
+        <div class="hero-carousel" aria-live="polite" aria-roledescription="carousel" aria-label="Featured products">
+          <div id="carouselSlides" class="slides">
+            <!-- JS will populate featured slides -->
+          </div>
+          <div class="carousel-controls">
+            <button id="prevSlide" aria-label="Previous slide">‹</button>
+            <button id="nextSlide" aria-label="Next slide">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <aside class="sidebar" aria-label="Categories">
+        <h2>Categories</h2>
+        <ul id="categoryList">
+          <!-- JS populates categories -->
+        </ul>
+      </aside>
+
+      <section id="products" class="product-grid" aria-label="Product grid">
+        <!-- JS will populate product cards -->
+      </section>
+    </section>
+  </main>
+
+  <!-- Auth Modal -->
+  <div id="authModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="closeAuth" aria-label="Close">×</button>
+      <div class="auth-tabs">
+        <button id="showLogin" class="active">Login</button>
+        <button id="showRegister">Register</button>
+      </div>
+      <form id="authForm" class="auth-form" aria-label="Login form">
+        <!-- dynamically toggled -->
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>© CODEx — <span id="year"></span> — Built with ❤️. Accessible & SEO optimized.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

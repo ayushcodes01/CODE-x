@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CODEx — Product</title>
+  <meta name="description" content="Product detail page for CODEx" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="brand" href="index.html">CODEx</a>
+      <div class="search"><input id="searchInputProduct" type="search" placeholder="Search products..." /></div>
+      <div class="header-actions">
+        <button id="themeToggleProduct">🌙</button>
+        <a class="cart-link" href="cart.html">🛒 <span id="cartCountP">0</span></a>
+        <button id="loginBtnProduct">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="productMain" role="main" class="product-page">
+    <div class="product-container">
+      <div class="product-gallery">
+        <div id="galleryMain" class="gallery-main" tabindex="0" aria-label="Product images">
+          <!-- Big image -->
+          <img id="mainImage" src="" alt="" />
+        </div>
+        <div id="thumbs" class="thumbs">
+          <!-- thumbnails -->
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h1 id="prodTitle">Product Title</h1>
+        <p id="prodPrice" class="price">₹0</p>
+        <div id="variants" class="variants">
+          <label for="sizeSelect">Size</label>
+          <select id="sizeSelect" aria-label="Select size"></select>
+          <label for="colorSelect">Color</label>
+          <select id="colorSelect" aria-label="Select color"></select>
+        </div>
+
+        <div class="quantity">
+          <label for="qty">Quantity</label>
+          <input id="qty" type="number" min="1" value="1" />
+        </div>
+
+        <div class="product-actions">
+          <button id="addToCartBtn" class="btn-primary">Add to Cart</button>
+          <button id="addToWishBtn" class="btn-ghost">Add to Wishlist</button>
+        </div>
+
+        <section class="description" aria-labelledby="descHeading">
+          <h2 id="descHeading">Description</h2>
+          <p id="prodDesc"></p>
+        </section>
+
+        <section class="reviews" aria-labelledby="reviewsHeading">
+          <h2 id="reviewsHeading">Customer Reviews</h2>
+          <div id="reviewsList">
+            <!-- reviews -->
+          </div>
+          <form id="reviewForm" aria-label="Submit review">
+            <label for="reviewText">Your review</label>
+            <textarea id="reviewText" rows="3"></textarea>
+            <button type="submit" class="btn-secondary">Submit Review</button>
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <section class="related" aria-label="Related products">
+      <h2>You may also like</h2>
+      <div id="relatedProducts" class="related-grid"></div>
+    </section>
+  </main>
+
+  <div id="zoomModal" class="modal zoom-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="close-modal" id="closeZoom">×</button>
+      <img id="zoomImage" src="" alt="Zoomed product image" />
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

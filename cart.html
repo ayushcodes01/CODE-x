@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CODEx — Cart</title>
+  <meta name="description" content="Your cart and checkout" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="brand" href="index.html">CODEx</a>
+      <div class="header-actions">
+        <a class="cart-link" href="cart.html">🛒</a>
+        <button id="loginBtnCart">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-page" role="main">
+    <h1>Your Cart</h1>
+    <div id="cartContainer" class="cart-container" aria-live="polite">
+      <!-- Cart items inserted via JS -->
+    </div>
+
+    <aside class="cart-summary">
+      <h2>Order Summary</h2>
+      <p id="subtotal">Subtotal: ₹0</p>
+      <div class="coupon">
+        <input id="couponInput" placeholder="Enter coupon code" aria-label="Coupon code" />
+        <button id="applyCoupon">Apply</button>
+      </div>
+      <p id="discount">Discount: ₹0</p>
+      <p id="total">Total: ₹0</p>
+      <a id="checkoutBtn" class="btn-primary" href="checkout.html">Proceed to Checkout</a>
+    </aside>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
